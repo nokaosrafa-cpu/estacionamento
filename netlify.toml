@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: no framework, no dependencies and no build command.
+# The files in this folder are served as they are.
+[build]
+  publish = "irmaos-tel-app"
